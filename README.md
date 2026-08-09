@@ -72,7 +72,7 @@ Contributions, issues, and feature requests are welcome! If you are looking to i
 - **Input Validation:** Add error handling to ensure text isn't entered when a number is expected.
 - **Data Persistence:** Implement File I/O to save schedule changes to a `.txt` or `.csv` file so data isn't lost on exit.
 
-Feel free to open an issue or submit a pull request!
+Feel free to open an issue or submit pull requests!
 
 ## 📝 License
 
